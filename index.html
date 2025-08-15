@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Power Leds - Iluminação Automotiva</title>
+    <meta name="description"
+        content="Produtos de LED automotivo de alta qualidade com garantia e instalação especializada." />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+</head>
+
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo">
+            <h1 class="nome-logo">POWER LEDS</h1>
+        </div>
+
+        <nav class="desktop-nav">
+            <a href="#home">Início</a>
+            <a href="#produtos">Produtos</a>
+        </nav>
+
+        <div class="header-right">
+            <div style="position: relative;">
+                <button id="cart-button" aria-label="Abrir carrinho">
+                    <i class="fas fa-shopping-cart"></i>
+                </button>
+                <span id="cart-count">0</span>
+            </div>
+            <button id="menu-button" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu">
+            <a href="#home">Início</a>
+            <a href="#produtos">Produtos</a>
+        </div>
+    </header>
+
+    <!-- Seção inicial -->
+    <section id="home">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ba23acaf-8508-4945-9558-705149061802.png"
+            alt="Carro esportivo iluminado com LEDs modernos à noite" />
+        <div class="container">
+            <div class="max-w-2xl">
+                <h1>
+                    ILUMINE SEU CARRO COM
+                    <span class="highlight">POWER LEDS</span>
+                </h1>
+                <p>Produtos de alta qualidade com garantia e instalação especializada.</p>
+                <div class="flex space-x-4">
+                    <a href="#produtos" class="btn-primary">Ver Produtos</a>
+                    <a href="#contact" class="btn-outline">Orçamento</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de produtos -->
+    <section id="produtos" class="produtos-section">
+        <div class="container">
+            <h2>Nossos Diferenciais</h2>
+            <div class="cards-grid">
+                <article class="info-card">
+                    <i class="fas fa-shield-alt fa-3x" style="color:#ef4444;"></i>
+                    <h3>Qualidade Garantida</h3>
+                    <p>Produtos testados e certificados para oferecer o melhor desempenho e durabilidade.</p>
+                </article>
+
+                <article class="info-card">
+                    <i class="fas fa-truck fa-3x" style="color:#ef4444;"></i>
+                    <h3>Retirada no local</h3>
+                </article>
+            </div>
+        </div>
+
+        <div class="produto-header">
+            <h2>
+                NOSSOS <span class="highlight-red">PRODUTOS</span>
+            </h2>
+            <p class="produtos-description">
+                Encontre os melhores LEDs automotivos para personalizar e melhorar seu veículo.
+            </p>
+
+            <div class="filter-buttons">
+                <button data-filter="all" class="active">Todos</button>
+                <button data-filter="T10">T10</button>
+                <button data-filter="T15">T15</button>
+                <button data-filter="Torpedo">Torpedo</button>
+            </div>
+
+            <div class="sub-filters" id="sub-filters" style="display:none;">
+                <button data-subfilter="all" class="active">Todos</button>
+                <button data-subfilter="t10">T10</button>
+                <button data-subfilter="t15">T15</button>
+                <button data-subfilter="31mm">31MM</button>
+                <button data-subfilter="41mm">41MM</button>
+            </div>
+        </div>
+
+        <div class="produtos-grid">
+
+            <article class="produto-card" data-category="T10">
+                <div class="produto-imagem">
+                    <img src="img/T10.png"
+                        alt="Farol LED T10">
+                </div>
+                <div class="produto-info">
+                    <h3>Led T10 CANBUS</h3>
+                    <p>Lâmpadas led de alta potência.</p>
+                    <div class="produto-medidas">
+                        <span class="medida highlight">T10</span>
+                    </div>
+                    <span class="preco">R$ 8,00</span>
+                    <button class="btn-add">Adicionar ao Carrinho</button>
+                </div>
+            </article>
+
+            <article class="produto-card" data-category="T10">
+                <div class="produto-imagem">
+                    <img src="img/t1.png"
+                        alt="Farol LED T10">
+                </div>
+                <div class="produto-info">
+                    <h3>Led T10 CANBUS</h3>
+                    <p>Lâmpadas led de alta potência.</p>
+                    <div class="produto-medidas">
+                        <span class="medida highlight">T10</span>
+                    </div>
+                    <span class="preco">R$ 8,00</span>
+                    <button class="btn-add">Adicionar ao Carrinho</button>
+                </div>
+            </article>
+
+            <article class="produto-card" data-category="T10">
+                <div class="produto-imagem">
+                    <img src="img/t1-0.jpg"
+                        alt="Farol LED T10">
+                </div>
+                <div class="produto-info">
+                    <h3>Led T10</h3>
+                    <p>Lâmpadas led de alta potência.</p>
+                    <div class="produto-medidas">
+                        <span class="medida highlight">T10</span>
+                    </div>
+                    <span class="preco">R$ 7,00</span>
+                    <button class="btn-add">Adicionar ao Carrinho</button>
+                </div>
+            </article>
+
+            <!-- Produto -->
+            <article class="produto-card" data-category="T15">
+                <div class="produto-imagem">
+                    <img src="img/T15.png"
+                        alt="Lanterna LED T15">
+                </div>
+                <div class="produto-info">
+                    <h3>Led T15</h3>
+                    <p>Lâmpadas led de alta potência.</p>
+                    <div class="produto-medidas">
+                        <span class="medida highlight">T15</span>
+                    </div>
+                    <span class="preco">R$ 8,00</span>
+                    <button class="btn-add">Adicionar ao Carrinho</button>
+                </div>
+            </article>
+
+            <!-- Produto -->
+
+            <article class="produto-card" data-category="Torpedo">
+                <div class="produto-imagem">
+                    <img src="img/topedo.jpg"
+                        alt="LED Interior T10">
+                </div>
+                <div class="produto-info">
+                    <h3>LED Interior Torpedo 41mm</h3>
+                    <p>Ilumine o interior com estilo.</p>
+                    <div class="produto-medidas">
+                        <span class="medida highlight">Torpedo 41mm</span>
+                    </div>
+                    <span class="preco">R$ 6,00</span>
+                    <button class="btn-add">Adicionar ao Carrinho</button>
+                </div>
+            </article>
+
+            <!-- Produto -->
+            <article class="produto-card" data-category="Torpedo">
+                <div class="produto-imagem">
+                    <img src="img/torpedo-31.jpg"
+                        alt="LED Interior 31MM">
+                </div>
+                <div class="produto-info">
+                    <h3>LED Interior 31MM</h3>
+                    <p>Conforto e elegância para seu carro.</p>
+                    <div class="produto-medidas">
+                        <span class="medida highlight">Torpedo 31 MM</span>
+                    </div>
+                    <span class="preco">R$ 6,00</span>
+                    <button class="btn-add">Adicionar ao Carrinho</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Mini Carrinho -->
+    <div id="mini-cart-overlay"></div>
+    <div id="mini-cart">
+        <div class="mini-cart-header">
+            <h3>Meu Carrinho</h3>
+            <button id="close-mini-cart">&times;</button>
+        </div>
+        <div id="mini-cart-items">
+            <!-- Produtos do carrinho vão aqui pelo JS -->
+        </div>
+        <div class="mini-cart-footer">
+            <div>
+                <strong>Total:</strong>
+                <span id="mini-cart-total">R$ 0,00</span>
+            </div>
+            <button id="mini-cart-checkout">Finalizar Compra</button>
+        </div>
+    </div>
+
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
